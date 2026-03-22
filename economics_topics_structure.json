@@ -1,0 +1,184 @@
+{
+  "economics": {
+
+    "advanced_microeconomics": {
+
+      "budget_constraint": {
+        "definition": "Represents all combinations of two goods that a consumer can purchase given income and prices.",
+        "formula": "PxX + PyY = M",
+        "graph_equation": "Y = (M/Py) - (Px/Py)X",
+        "plot_type": "linear",
+        "slope": "-Px/Py",
+        "intercepts": {
+          "x_intercept": "M/Px",
+          "y_intercept": "M/Py"
+        }
+      },
+
+      "slutsky_equation": {
+        "definition": "Separates price effect into substitution and income effects.",
+        "formula": "dX/dP = substitution_effect + income_effect",
+        "graph_logic": "Movement from original equilibrium to compensated equilibrium then final equilibrium",
+        "plot_type": "indifference_curve_shift"
+      },
+
+      "hicksian_demand": {
+        "definition": "Compensated demand holding utility constant.",
+        "formula": "h(p,u)",
+        "graph_equation": "Utility constant indifference curve tangent to new budget line",
+        "plot_type": "compensated_demand"
+      },
+
+      "revealed_preference_theory": {
+        "definition": "Preferences inferred from observed choices.",
+        "condition": "If bundle A chosen when A and B affordable, then A ≻ B",
+        "consistency_condition": "Weak Axiom of Revealed Preference (WARP)",
+        "plot_type": "budget_choice_region"
+      },
+
+      "game_theory": {
+        "definition": "Study of strategic decision making.",
+        "core_equation": "Best Response_i(s_-i)",
+        "nash_equilibrium_condition": "No player benefits from unilateral deviation",
+        "matrix_representation": "Payoff matrix representation typical"
+      },
+
+      "welfare_economics": {
+        "definition": "Study of optimal allocation of resources.",
+        "graph_equation": "UPF: U2 = f(U1)",
+        "plot_type": "utility_possibility_frontier"
+      },
+
+      "pareto_efficiency": {
+        "definition": "No reallocation improves one agent without harming another.",
+        "efficiency_condition": "MRS_A = MRS_B",
+        "graph_equation": "Contract curve inside Edgeworth box"
+      },
+
+      "externalities": {
+        "definition": "Third-party effects outside market transactions.",
+        "key_equations": {
+          "social_cost": "MSC = MPC + MEC",
+          "social_benefit": "MSB = MPB + MEB"
+        },
+        "plot_type": "msc_mpc_divergence"
+      },
+
+      "public_goods": {
+        "definition": "Non-rival and non-excludable goods.",
+        "aggregation_rule": "Vertical summation of individual demand curves",
+        "graph_equation": "MSB = Σ individual marginal benefits"
+      },
+
+      "asymmetric_information": {
+        "definition": "Unequal information between agents.",
+        "models": {
+          "adverse_selection": "Akerlof lemons model",
+          "moral_hazard": "Hidden action framework"
+        }
+      }
+    },
+
+
+    "advanced_macroeconomics": {
+
+      "is_lm_model": {
+        "definition": "Simultaneous equilibrium in goods and money markets.",
+        "is_curve_equation": "Y = C(Y-T) + I(r) + G",
+        "lm_curve_equation": "M/P = L(Y,r)",
+        "reduced_form_solution": "Solve IS = LM for equilibrium (Y*, r*)",
+        "plot_axes": {
+          "x_axis": "Income (Y)",
+          "y_axis": "Interest Rate (r)"
+        }
+      },
+
+      "phillips_curve": {
+        "definition": "Inflation-unemployment tradeoff relationship.",
+        "short_run_equation": "π = πe - β(u - un)",
+        "long_run_equation": "u = un",
+        "plot_type": "downward_sloping_short_run_vertical_long_run"
+      },
+
+      "solow_growth_model": {
+        "definition": "Long-run growth from capital accumulation and technology.",
+        "production_function": "Y = K^α(AL)^(1-α)",
+        "capital_accumulation": "dk/dt = s f(k) - (n + δ)k",
+        "steady_state_condition": "s f(k*) = (n + δ)k*"
+      },
+
+      "harrod_domar_model": {
+        "definition": "Growth driven by savings and capital-output ratio.",
+        "growth_equation": "g = s / v",
+        "instability_condition": "Actual growth ≠ warranted growth"
+      },
+
+      "keynesian_multiplier": {
+        "definition": "Amplification of initial spending change.",
+        "multiplier_equation": "k = 1 / (1 - MPC)",
+        "income_change_equation": "ΔY = k × ΔI"
+      },
+
+      "liquidity_trap": {
+        "definition": "Monetary policy ineffective at very low interest rates.",
+        "lm_condition": "Money demand infinitely elastic",
+        "graph_equation": "LM horizontal at low r"
+      },
+
+      "rational_expectations": {
+        "definition": "Agents optimally forecast future variables.",
+        "expectation_equation": "E_t(X_{t+1}) = model-consistent forecast"
+      },
+
+      "business_cycles": {
+        "definition": "Fluctuations around long-run growth trend.",
+        "output_equation": "Y_t = Y_trend + Y_cycle",
+        "cycle_pattern": "Expansion → Peak → Recession → Trough"
+      }
+    },
+
+
+    "indian_economy": {
+
+      "lpg_reforms_1991": {
+        "definition": "Shift toward liberalization, privatization, globalization.",
+        "policy_components": {
+          "liberalization": "Removal of industrial licensing",
+          "privatization": "Disinvestment of PSUs",
+          "globalization": "Trade openness and FDI inflows"
+        }
+      },
+
+      "fiscal_deficit_framework": {
+        "definition": "Gap between expenditure and receipts excluding borrowings.",
+        "formula": "Fiscal Deficit = Total Expenditure − (Revenue Receipts + Non-debt Capital Receipts)",
+        "target_rule": "FRBM Act limits deficit as % of GDP"
+      },
+
+      "rbi_structure": {
+        "definition": "Central bank governing monetary policy in India.",
+        "policy_rule_equation": "Repo Rate → Inflation Targeting Transmission",
+        "decision_body": "Monetary Policy Committee"
+      },
+
+      "niti_aayog": {
+        "definition": "Strategic policy think tank replacing Planning Commission.",
+        "planning_model": "Bottom-up cooperative federalism"
+      },
+
+      "inflation_targeting_india": {
+        "definition": "Flexible inflation targeting regime.",
+        "target_band": "π = 4% ± 2%",
+        "policy_instrument": "Repo rate adjustments"
+      },
+
+      "gst_structure": {
+        "definition": "Destination-based value-added tax system.",
+        "tax_identity": "GST = CGST + SGST (intra-state) OR IGST (inter-state)",
+        "efficiency_gain": "Removes cascading tax layers"
+      }
+
+    }
+
+  }
+}
